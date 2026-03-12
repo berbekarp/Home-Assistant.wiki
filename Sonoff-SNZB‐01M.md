@@ -1,4 +1,4 @@
-```markdown
+
 # Sonoff SNZB-01M (Orb) beállítása Home Assistant ZHA alatt
 
 A Sonoff SNZB-01M (más néven Sonoff Orb 4-in-1) egy kiváló vezeték nélküli Zigbee okosgomb. Azonban a Home Assistant beépített ZHA (Zigbee Home Automation) integrációjával használva "dobozból kivéve" problémák adódhatnak:
@@ -92,6 +92,6 @@ actions:
 
 *Tipp: A többi gombhoz használd ugyanezt az alapot, csak változtasd meg az `endpoint_id` értékét a megfelelő gomb sorszámára (1-4), illetve igény szerint a `command` értékét (pl. `remote_button_double_press`).*
 
-```
 
-***
+
+
